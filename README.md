@@ -258,6 +258,8 @@ Only projects meeting all of the following criteria are listed.
 
 > Other Korea-specific MCP servers not covered by the categories above.
 
+**[IntelliCore A2A Gateway](https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp)** – 한국어 사이트의 법령 고지 점검, PG 설정 스캔, 다국어 문서 렌더링 스킬을 호출 단위로 과금하는 MCP·A2A 게이트웨이입니다.
+
 **[kr-movie-tv-mcp](https://github.com/carasjung/kr-movie-tv-mcp)** – 한국 영화와 드라마의 박스오피스, 시청률, 수상 이력, 스트리밍 제공 여부, 출연진 정보를 조회하는 MCP 서버입니다.
 
 ---
