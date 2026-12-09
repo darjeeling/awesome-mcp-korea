@@ -234,6 +234,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[mcp-korean-spell](https://github.com/winterjung/mcp-korean-spell)** – 한국어 맞춤법과 문법 오류를 교정하는 도구를 제공하는 MCP 서버입니다.
 
+**[uxuiguard](https://github.com/leten02/uxuiguard)** – 외부 API 없이 로컬에서 한국어 문구·UX 카피 진단(`~하는/~드리는 명사`, 번역투, 이중 피동, 높임체 혼용), 원본 대조 검증, 프로젝트 `DESIGN.md` 스캔을 제공하는 stdio MCP 서버입니다.
+
 ---
 
 ### 🤝 Collaboration & Communication
