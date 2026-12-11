@@ -258,6 +258,8 @@ Only projects meeting all of the following criteria are listed.
 
 > Other Korea-specific MCP servers not covered by the categories above.
 
+**[jangsejong/tistory-mcp](https://github.com/jangsejong/tistory-mcp)** – 티스토리 블로그의 글 발행(비공개 기본)·수정·삭제·목록 조회와 이미지 업로드, 임시저장을 제공하는 비공식 MCP 서버입니다.
+
 **[kr-movie-tv-mcp](https://github.com/carasjung/kr-movie-tv-mcp)** – 한국 영화와 드라마의 박스오피스, 시청률, 수상 이력, 스트리밍 제공 여부, 출연진 정보를 조회하는 MCP 서버입니다.
 
 ---
