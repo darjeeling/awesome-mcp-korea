@@ -110,6 +110,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[pykrx-mcp](https://github.com/sharebook-kr/pykrx-mcp)** – pykrx 라이브러리 기반으로 KOSPI·KOSDAQ·KONEX 주가, 재무제표, 투자자별 수급 및 공매도 데이터를 제공하는 MCP 서버입니다.
 
+**[Quantus Cloud](https://github.com/STOA-company/quantus-plugins)** – 한국·미국 주식 실제 시장·재무·팩터 데이터로 투자 아이디어를 백테스트·검증하고, 주문 문장을 사용자 확인 후 실행되는 주문 확인 카드(본인이 퀀터스에 연결한 한국투자증권·DB증권 공식 API 연동)로 전환하는 원격 MCP 서버(Streamable HTTP + OAuth)입니다. 과거 결과는 미래 수익을 보장하지 않으며 투자 권유가 아닙니다.
+
 **[redoxnet/mcp-lsopenapi](https://github.com/redoxnet/mcp-lsopenapi)** – LS증권 OpenAPI를 통해 국내 주식 시세, 차트, 지표 데이터를 자연어 도구로 조회하는 MCP 서버입니다.
 
 **[snaiws/DART-mcp-server](https://github.com/snaiws/DART-mcp-server)** – 금융감독원 DART API를 활용해 상장기업 공시, 기업 개황, 재무 정보 등을 조회하는 MCP 서버입니다.
