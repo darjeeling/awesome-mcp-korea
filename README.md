@@ -114,6 +114,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[snaiws/DART-mcp-server](https://github.com/snaiws/DART-mcp-server)** – 금융감독원 DART API를 활용해 상장기업 공시, 기업 개황, 재무 정보 등을 조회하는 MCP 서버입니다.
 
+**[webin-x402-mcp-gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)** – 별도 API 키 없이 KOSPI·KOSDAQ 2,700여 상장사의 재무·밸류에이션·외국인 지분율 및 실시간 금융 데이터를 한·영 양언어로 조회하는 호스티드 Streamable HTTP MCP 서버입니다.
+
 ---
 
 ### 🏠 Real Estate
