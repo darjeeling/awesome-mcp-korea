@@ -232,6 +232,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[kordoc](https://github.com/chrisryugj/kordoc)** – 한글(HWP, HWPX) 및 PDF 문서를 파싱해 텍스트·마크다운으로 변환하며, 문서 비교·표 추출·양식 인식 등 7가지 도구를 제공하는 MCP 서버입니다.
 
+**[korean-romanize](https://github.com/GeunwooH/korean-romanize)** – 한글 주소·지명·메뉴 등을 국어의 로마자 표기법(2000)에 따라 로마자로 변환하는 원격 MCP 서버(Streamable HTTP)이자 HTTP API입니다.
+
 **[mcp-korean-spell](https://github.com/winterjung/mcp-korean-spell)** – 한국어 맞춤법과 문법 오류를 교정하는 도구를 제공하는 MCP 서버입니다.
 
 ---
