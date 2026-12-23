@@ -234,6 +234,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[mcp-korean-spell](https://github.com/winterjung/mcp-korean-spell)** – 한국어 맞춤법과 문법 오류를 교정하는 도구를 제공하는 MCP 서버입니다.
 
+**[subdrop](https://github.com/woocheol33/subdrop)** – 유튜브 등 영어 영상의 자막을 추출하거나 로컬 Whisper로 받아 적고, 사용자의 Claude·Codex가 번역한 한국어 자막을 로컬 플레이어에서 원문과 함께 보여 주는 MCP 서버입니다.
+
 ---
 
 ### 🤝 Collaboration & Communication
