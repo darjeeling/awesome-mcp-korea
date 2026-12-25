@@ -259,6 +259,7 @@ Only projects meeting all of the following criteria are listed.
 > Other Korea-specific MCP servers not covered by the categories above.
 
 **[kr-movie-tv-mcp](https://github.com/carasjung/kr-movie-tv-mcp)** – 한국 영화와 드라마의 박스오피스, 시청률, 수상 이력, 스트리밍 제공 여부, 출연진 정보를 조회하는 MCP 서버입니다.
+**[MartLLM](https://martllm.com/ko)** – 1,400개 이상의 텍스트·이미지·영상·음성 모델을 하나의 OpenAI/Anthropic 호환 API로 쓰는 마켓이며, 호출 전에 모델별 단가를 먼저 보여줍니다. MCP 서버도 제공합니다. 한국어 UI 지원(유료, 무료 등급 없음).
 
 ---
 
