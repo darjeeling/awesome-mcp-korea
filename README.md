@@ -110,6 +110,8 @@ Only projects meeting all of the following criteria are listed.
 
 **[pykrx-mcp](https://github.com/sharebook-kr/pykrx-mcp)** – pykrx 라이브러리 기반으로 KOSPI·KOSDAQ·KONEX 주가, 재무제표, 투자자별 수급 및 공매도 데이터를 제공하는 MCP 서버입니다.
 
+**[R7lab/r7lab-mcp-actors](https://github.com/R7lab/r7lab-mcp-actors)** – 업비트·빗썸·코인원 김치 프리미엄 및 선물 펀딩비, 네이버 금융 KOSPI·KOSDAQ 수급·펀더멘털, 네이버 블로그·무신사 랭킹을 포함한 20개 읽기 전용 도구를 제공하는 무인증 Streamable HTTP MCP 서버 및 Python stdio 브리지입니다.
+
 **[redoxnet/mcp-lsopenapi](https://github.com/redoxnet/mcp-lsopenapi)** – LS증권 OpenAPI를 통해 국내 주식 시세, 차트, 지표 데이터를 자연어 도구로 조회하는 MCP 서버입니다.
 
 **[snaiws/DART-mcp-server](https://github.com/snaiws/DART-mcp-server)** – 금융감독원 DART API를 활용해 상장기업 공시, 기업 개황, 재무 정보 등을 조회하는 MCP 서버입니다.
