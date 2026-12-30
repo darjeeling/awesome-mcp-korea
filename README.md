@@ -258,6 +258,8 @@ Only projects meeting all of the following criteria are listed.
 
 > Other Korea-specific MCP servers not covered by the categories above.
 
+**[auvylo-mcp](https://github.com/RoklyWang/auvylo-mcp)** – 24절기·시간대 보정이 적용된 한국 사주명리(만세력·십성·십이운성·대운·세운)와 서양 천궁도 좌표를 결정론적으로 계산하는 [오빌로(Auvylo)](https://auvylo.com) 공식 원격 MCP 서버입니다.
+
 **[kr-movie-tv-mcp](https://github.com/carasjung/kr-movie-tv-mcp)** – 한국 영화와 드라마의 박스오피스, 시청률, 수상 이력, 스트리밍 제공 여부, 출연진 정보를 조회하는 MCP 서버입니다.
 
 ---
